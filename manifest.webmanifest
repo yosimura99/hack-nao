@@ -1,0 +1,33 @@
+{
+  "name": "Hack Não",
+  "short_name": "Hack Não",
+  "description": "Sảnh đố vui logic — sáu trò chơi, không quảng cáo.",
+  "id": "/hack-nao/",
+  "start_url": "/hack-nao/",
+  "scope": "/hack-nao/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#C7D8F2",
+  "theme_color": "#C7D8F2",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/hack-nao/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/hack-nao/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/hack-nao/icons/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
